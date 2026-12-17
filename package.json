@@ -1,6 +1,6 @@
 {
 	"name": "monospace-lightkey",
-	"version": "2.2.2",
+	"version": "2.2.3",
 	"main": "index.js",
 	"scripts": {
 		"test": "echo \"Error: no test specified\" && exit 1",
